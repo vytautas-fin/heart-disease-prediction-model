@@ -1,0 +1,11 @@
+
+# ignore peer-reviews folder
+/peer-reviews/
+
+
+# Ignore data files not used in project
+/data/test.csv
+/data/train.csv
+
+# ignore cache files
+/__pycache__/
